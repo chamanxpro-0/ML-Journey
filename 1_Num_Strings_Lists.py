@@ -22,8 +22,32 @@ print(random.randint(1, 100))
 x = "Double quotes"
 y = 'Single quotes'
 print(f"string examples are: {x} and {y}")
+print(f"String slicing x = {x[2:5]}")
+print(f"From end {y[2:]}")
+print(f"From start {y[:5]}")
+print(x.upper())
+print(y.lower())
+print(x.replace("Double", "Single"))
+print(x+" "+y)
 
 # Lists in Python are ordered collections of items that can hold a variety of data types, including numbers, strings, and even other lists. Lists are defined using square brackets [ ] and can be modified after creation (they are mutable). You can add, remove, or change elements in a list.
 
 my_list = [1, 2, 3, "Hello", "World"]
+my_list2 = [1, 2, 3, 4, "Hello", "World"]
 print(f"List examples are: {my_list}")
+my_list.append("Python")
+print(f"Updated list: {my_list}")
+my_list.remove(3)
+print(my_list)
+my_list.clear()
+print(my_list)
+my_list.copy()
+print(my_list)
+my_list2.insert(2, "Inserted")
+print(my_list2)
+my_list2.pop(5)
+print(my_list2)
+my_list2.reverse()
+print(my_list2)
+my_list2.sort()
+print(my_list2)
